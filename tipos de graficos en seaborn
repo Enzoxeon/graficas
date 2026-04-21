@@ -1,0 +1,43 @@
+Gráficos relacionales
+
+scatterplot – dispersión de puntos
+lineplot – líneas (ideal para series temporales)
+relplot – interfaz general para ambos
+
+Gráficos de distribución
+
+histplot – histograma
+kdeplot – densidad de kernel
+ecdfplot – función de distribución acumulada empírica
+rugplot – marcas en los ejes
+displot – interfaz general para distribuciones
+
+Gráficos categóricos
+
+stripplot – puntos por categoría
+swarmplot – puntos sin superposición
+boxplot – caja y bigotes
+violinplot – distribución + caja
+boxenplot – caja extendida (letter-value plot)
+pointplot – estimación con intervalos de confianza
+barplot – barras con estimación estadística
+countplot – conteo de observaciones
+catplot – interfaz general para todos los categóricos
+
+Gráficos de regresión
+
+regplot – dispersión + línea de regresión
+lmplot – regplot con FacetGrid
+residplot – residuos de regresión
+
+Gráficos de matrices
+
+heatmap – mapa de calor
+clustermap – heatmap con clustering jerárquico
+pairplot – matriz de dispersión entre variables
+PairGrid – grilla personalizable para pares
+
+Gráficos de ejes múltiples
+
+FacetGrid – grilla de subgráficos por categorías
+JointGrid / jointplot – distribución conjunta + marginales
